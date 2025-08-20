@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>My Personal Webpage</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* Header with profile picture and name */
+        header {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 30px 20px;
+            background-color: #ffffff;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        #profile-pic {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #4CAF50;
+        }
+
+        #name {
+            margin-top: 15px;
+            font-size: 24px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        /* Projects section */
+        main {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 50px 20px;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+            width: 100%;
+            max-width: 800px;
+        }
+
+        .project {
+            background-color: #ffffff;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .project:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+        }
+
+        /* Footer with socials */
+        footer {
+            background-color: #333;
+            padding: 20px 0;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        .social-icon {
+            width: 40px;
+            height: 40px;
+            fill: #fff;
+            transition: fill 0.3s;
+        }
+
+        .social-icon:hover {
+            fill: #4CAF50;
+        }
+
+        /* Optional: icons styling; using SVG icons from Font Awesome or similar */
+        a {
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <img src="profile.png" alt="Profile Picture" id="profile-pic" />
+        <div id="name">@June</div>
+    </header>
+
+    <!-- Projects Section -->
+    <main>
+        <div class="projects">
+            <div class="project" onclick="window.location.href='project1.html'">
+                Project 1
+            </div>
+            <div class="project" onclick="window.location.href='project2.html'">
+                Project 2
+            </div>
+            <div class="project" onclick="window.location.href='project3.html'">
+                Project 3
+            </div>
+            <div class="project" onclick="window.location.href='project4.html'">
+                Project 4
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer with Social Links -->
+    <footer>
+        <a href="https://www.youtube.com/" target="_blank" aria-label="YouTube">
+            <!-- YouTube SVG Icon -->
+            <svg class="social-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                <path d="M19.615 3.184c-1.944-.084-6.132-.084-8.077 0-2.44.084-4.052 1.082-5.468 2.468-1.388 1.387-2.385 3.032-2.468 5.468-.084 1.944-.084 6.132 0 8.077.084 2.44 1.082 4.052 2.468 5.468 1.387 1.388 3.032 2.385 5.468 2.468 1.944.084 6.132.084 8.077 0 2.44-.084 4.052-1.082 5.468-2.468 1.388-1.387 2.385-3.032 2.468-5.468.084-1.944.084-6.132 0-8.077-.084-2.44-1.082-4.052-2.468-5.468-1.388-1.388-3.032-2.385-5.468-2.468zm-8.615 14.816v-9l8 4.5-8 4.5z"/>
+            </svg>
+        </a>
+        <a href="https://facebook.com/" target="_blank" aria-label="Facebook">
+            <!-- Facebook SVG Icon -->
+            <svg class="social-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                <path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.324v21.351c0 .73.593 1.324 1.325 1.324h11.495v-9.294h-3.127v-3.622h3.127v-2.672c0-3.1 1.894-4.788 4.66-4.788 1.325 0 2.464.098 2.794.142v3.24l-1.923.001c-1.509 0-1.799.718-1.799 1.77v2.319h3.598l-.468 3.622h-3.13v9.294h6.127c.73 0 1.324-.594 1.324-1.324v-21.35c0-.73-.594-1.324-1.324-1.324z"/>
+            </svg>
+        </a>
+        <a href="https://github.com/" target="_blank" aria-label="GitHub">
+            <!-- GitHub SVG Icon -->
+            <svg class="social-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.207 11.387.599.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.726-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.757-1.333-1.757-1.089-.744.084-.729.084-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.998.107-.775.418-1.305.762-1.605-2.665-.308-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.308-.535-1.548.117-3.222 0 0 1.008-.323 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.553 3.297-1.23 3.297-1.23.653 1.674.242 2.914.118 3.222.77.84 1.235 1.91 1.235 3.221 0 4.609-2.807 5.621-5.479 5.921.43.372.823 1.102.823 2.222 0 1.606-.015 2.898-.015 3.293 0 .322.219.694.825.576 4.765-1.588 8.2-6.084 8.2-11.386 0-6.627-5.373-12-12-12z"/>
+            </svg>
+        </a>
+        <a href="https://www.tiktok.com/" target="_blank" aria-label="TikTok">
+            <!-- TikTok SVG Icon -->
+            <svg class="social-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                <path d="M12 0c-2.21 0-4 1.79-4 4v4h-2v4h2v8h4v-8h2v-4h-2v-4c0-2.21-1.79-4-4-4z"/>
+            </svg>
+        </a>
+    </footer>
+
+</body>
+</html>
